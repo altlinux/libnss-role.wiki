@@ -1,0 +1,19 @@
+@startuml
+
+component role_domain_users [
+role: Domain Users
+]
+
+component group_cdrom [
+privilege: cdrom
+]
+
+component group_video [
+privilege: video
+]
+
+role_domain_users --> group_cdrom
+role_domain_users --> group_video
+
+@enduml
+

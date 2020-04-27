@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="171px" preserveAspectRatio="none" style="width:348px;height:171px;" version="1.1" viewBox="0 0 348 171" width="348px" zoomAndPan="magnify"><defs><filter height="300%" id="fzl06rtvvi9or" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[45442f3437a4be724dcd98d47004b800]
+entity role_domain_users--><rect fill="#FEFECE" filter="url(#fzl06rtvvi9or)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="170" x="87.5" y="8"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="237.5" y="13"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="235.5" y="15"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="235.5" y="19"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="130" x="102.5" y="40.9951">role: Domain Users</text><!--MD5=[7756f1f9f53f09776d9fdf2245dd8a0e]
+entity group_cdrom--><rect fill="#FEFECE" filter="url(#fzl06rtvvi9or)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="151" x="6" y="114"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="137" y="119"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="135" y="121"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="135" y="125"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="111" x="21" y="146.9951">privilege: cdrom</text><!--MD5=[f44f7cd587df590e08213616ca354298]
+entity group_video--><rect fill="#FEFECE" filter="url(#fzl06rtvvi9or)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="145" x="192" y="114"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="317" y="119"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="315" y="121"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="315" y="125"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="105" x="207" y="146.9951">privilege: video</text><!--MD5=[c5d37a409f28a54c1842f7dcceb9b9b8]
+link role_domain_users to group_cdrom--><path d="M153.201,54.056 C138.844,70.4639 119.207,92.9062 104.1134,110.1562 " fill="none" id="role_domain_users-&gt;group_cdrom" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="100.7709,113.9761,109.7078,109.837,104.0635,110.2133,103.6872,104.5689,100.7709,113.9761" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[364aaf3d3305d39c8f6180e09527b210]
+link role_domain_users to group_video--><path d="M192.011,54.056 C206.526,70.4639 226.379,92.9062 241.638,110.1562 " fill="none" id="role_domain_users-&gt;group_video" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="245.017,113.9761,242.0488,104.5852,241.7037,110.2315,236.0574,109.8864,245.017,113.9761" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[354bf1e81aef5b23906a6c747528f963]
+@startuml
+component role_domain_users [
+role: Domain Users
+]
+
+component group_cdrom [
+privilege: cdrom
+]
+
+component group_video [
+privilege: video
+]
+
+role_domain_users - -> group_cdrom
+role_domain_users - -> group_video
+@enduml
+
+PlantUML version 1.2020.09beta3(Unknown compile time)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 14.0.1+7
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>
