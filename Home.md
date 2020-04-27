@@ -69,4 +69,4 @@ Domain Users:users
 
 ## Architecture
 
-
+![Architecture](plantuml/svg/architecture.svg)
